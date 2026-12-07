@@ -9,7 +9,7 @@ COPY app/ app/
 COPY scripts/build.ts scripts/build.ts
 RUN bun scripts/build.ts
 
-FROM ghcr.io/acidghost/yt-dlp-oci:2026.10.26-0@sha256:3f27a361ecb7810239701b6aa18701179690148601e5fe83636c49d781f01dbb
+FROM ghcr.io/acidghost/yt-dlp-oci:2026.11.23-0@sha256:50a9ae95a4daa0a8df68d9fb06f3b6c53a8b20fce221168e177410c38d0b1d13
 USER root
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ffmpeg \
