@@ -4,6 +4,6 @@ lockfile = true
 pin = true
 
 [tools]
-biome = "2.5.15"
+biome = "2.6.10"
 bun = "1.4.5"
 just = "1.59.0"
